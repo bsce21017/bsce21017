@@ -1,6 +1,6 @@
 - 👋Hi, My name is Muhammad Abubakar Saif
 - 👀 I’m interested in Software development
-- 🌱 I’m currently learning Computer Engineering
+- 🌱 I have done Computer Engineering
 - 💞️ I’m looking to collaborate on ...
 - 📫 reach me at BrainGenz 
 - 🌱 I have done BS Computer Engineering from Information Technology University (ITU)
